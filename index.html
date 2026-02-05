@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Living Malaga - Servicios Inmobiliarios</title>
+  <meta name="description" content="Living Malaga - Tu hogar junto al mar. Propiedades residenciales en la Costa del Sol.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin="">
+
+  <!-- App CSS -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="navbar__container">
+      <a href="#" class="navbar__brand">
+        <img src="LOGO/Logo_Living_Malaga_PNG_No_Background.png" alt="Living Malaga Logo" class="navbar__logo">
+        <span class="navbar__brand-text">Living Malaga</span>
+      </a>
+
+      <div class="navbar__links" id="navLinks">
+        <a href="#properties" class="navbar__link" data-i18n="nav.properties">Propiedades</a>
+        <a href="#map" class="navbar__link" data-i18n="nav.map">Mapa</a>
+        <a href="#about" class="navbar__link" data-i18n="nav.about">Sobre Nosotros</a>
+        <a href="#contact" class="navbar__link" data-i18n="nav.contact">Contacto</a>
+      </div>
+
+      <div class="navbar__actions">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-switcher__btn" id="langBtn" aria-label="Cambiar idioma" aria-expanded="false">
+            <span class="lang-switcher__current" id="langCurrent">ES</span>
+            <svg class="lang-switcher__arrow" width="12" height="12" viewBox="0 0 12 12" fill="none">
+              <path d="M3 5L6 8L9 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="lang-switcher__dropdown" id="langDropdown" role="listbox">
+            <button class="lang-switcher__option" data-lang="es" role="option">ES - Español</button>
+            <button class="lang-switcher__option" data-lang="en" role="option">EN - English</button>
+            <button class="lang-switcher__option" data-lang="de" role="option">DE - Deutsch</button>
+            <button class="lang-switcher__option" data-lang="pl" role="option">PL - Polski</button>
+          </div>
+        </div>
+
+        <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <h1 class="hero__headline" data-i18n="hero.headline">Tu hogar junto al mar</h1>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">Descubre las mejores propiedades en la Costa del Sol. Vivir en Málaga es disfrutar del sol, la playa y la calidad de vida.</p>
+      <a href="#properties" class="hero__cta" data-i18n="hero.cta">Ver Propiedades</a>
+    </div>
+  </section>
+
+  <!-- ========== DECORATIVE RULE ========== -->
+  <div class="decorative-rule" aria-hidden="true">
+    <span class="decorative-rule__line"></span>
+    <span class="decorative-rule__dot"></span>
+    <span class="decorative-rule__line"></span>
+  </div>
+
+  <!-- ========== PROPERTIES ========== -->
+  <section class="section properties" id="properties">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="properties.overline">Costa del Sol</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="properties.title">Nuestras Propiedades</h2>
+      <p class="section__subtitle reveal-on-scroll" data-i18n="properties.subtitle">Encuentra tu hogar ideal en la Costa del Sol</p>
+      <div class="properties__grid reveal-stagger" id="propertiesGrid">
+        <!-- Property cards rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MAP ========== -->
+  <section class="section map-section" id="map">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="map.overline">Explora</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="map.title">Ubicaciones</h2>
+      <p class="section__subtitle reveal-on-scroll" data-i18n="map.subtitle">Explora nuestras propiedades en el mapa</p>
+      <div class="map__wrapper reveal-scale">
+        <div id="mapContainer" class="map__container"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="section about" id="about">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="about.overline">Quiénes Somos</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="about.title">Sobre Nosotros</h2>
+      <div class="about__content">
+        <div class="about__text reveal-from-left">
+          <p data-i18n="about.p1">Living Málaga Servicios Inmobiliarios, S.L. es una empresa inmobiliaria con sede en Málaga, especializada en propiedades residenciales en la Costa del Sol. Nuestro compromiso es ofrecer un servicio personalizado y cercano, ayudando a nuestros clientes a encontrar la vivienda perfecta.</p>
+          <p data-i18n="about.p2">Con un profundo conocimiento del mercado inmobiliario local, te acompañamos en cada paso del proceso: desde la búsqueda de la propiedad ideal hasta la firma ante notario. Trabajamos con promociones de obra nueva y propiedades de segunda mano en las mejores ubicaciones de Málaga y alrededores.</p>
+          <p data-i18n="about.p3">Nuestro equipo habla español, inglés, alemán y polaco, lo que nos permite atender a una clientela internacional con la misma calidad y cercanía.</p>
+        </div>
+        <div class="about__image reveal-from-right">
+          <img src="LOGO/Logo_Living_Malaga_PNG_No_Background.png" alt="Living Malaga" class="about__logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="contact.overline">Hablemos</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="contact.title">Contacto</h2>
+      <p class="section__subtitle reveal-on-scroll" data-i18n="contact.subtitle">Estamos aquí para ayudarte. Escríbenos y te responderemos lo antes posible.</p>
+      <div class="contact__layout">
+        <form class="contact__form" id="contactForm" action="https://formspree.io/f/{YOUR_FORM_ID}" method="POST">
+          <input type="hidden" name="_subject" data-i18n-value="modal.contactSubject" value="Consulta desde la web">
+          <!-- Honeypot -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-group">
+            <label for="contactName" data-i18n="contact.name">Nombre</label>
+            <input type="text" id="contactName" name="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label for="contactEmail" data-i18n="contact.email">Email</label>
+            <input type="email" id="contactEmail" name="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="contactPhone" data-i18n="contact.phone">Teléfono</label>
+            <input type="tel" id="contactPhone" name="phone" data-i18n-placeholder="contact.phonePlaceholder" placeholder="Tu número de teléfono">
+          </div>
+          <div class="form-group">
+            <label for="contactMessage" data-i18n="contact.message">Mensaje</label>
+            <textarea id="contactMessage" name="message" rows="5" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Cuéntanos qué buscas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" data-i18n="contact.send">Enviar Mensaje</button>
+          <div class="form-feedback" id="contactFeedback"></div>
+        </form>
+
+        <div class="contact__info">
+          <h3 data-i18n="contact.infoTitle">Información de contacto</h3>
+          <ul class="contact__details">
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:info@livingmalaga.es">info@livingmalaga.es</a>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <a href="tel:+34608516431">+34 608 516 431</a> (ES)<br>
+                <a href="tel:+4407749753386">+44 07749 753386</a> (UK)
+              </div>
+            </li>
+            <li>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <span data-i18n="contact.address">Dirección</span>:<br>
+                Calle Pintor Jose Ponce,<br>
+                29017, Malaga, Spain
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__content">
+        <div class="footer__brand">
+          <img src="LOGO/Logo_Living_Malaga_PNG_No_Background.png" alt="Living Malaga" class="footer__logo">
+          <span class="footer__brand-text">Living Malaga</span>
+        </div>
+        <p class="footer__copyright" data-i18n="footer.copyright">&copy; 2025 Living Málaga Servicios Inmobiliarios, S.L. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== PROPERTY MODAL ========== -->
+  <div class="modal" id="propertyModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal__backdrop" id="modalBackdrop"></div>
+    <div class="modal__content" role="document">
+      <button class="modal__close" id="modalClose" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <!-- Carousel -->
+      <div class="carousel" id="modalCarousel">
+        <div class="carousel__track" id="carouselTrack"></div>
+        <button class="carousel__btn carousel__btn--prev" id="carouselPrev" aria-label="Anterior">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel__btn carousel__btn--next" id="carouselNext" aria-label="Siguiente">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+        <div class="carousel__dots" id="carouselDots"></div>
+      </div>
+
+      <!-- Property Info -->
+      <div class="modal__body">
+        <h2 class="modal__title" id="modalTitle"></h2>
+        <p class="modal__location" id="modalLocation"></p>
+        <p class="modal__price" id="modalPrice"></p>
+
+        <div class="modal__specs" id="modalSpecs"></div>
+
+        <div class="modal__description" id="modalDescription"></div>
+
+        <h3 class="modal__section-title" data-i18n="modal.features">Características principales</h3>
+        <ul class="modal__features" id="modalFeatures"></ul>
+
+        <h3 class="modal__section-title" data-i18n="modal.communityFeatures">Zonas comunes</h3>
+        <div class="modal__community" id="modalCommunity"></div>
+
+        <!-- Request Info Form -->
+        <h3 class="modal__section-title" data-i18n="modal.requestInfo">Solicitar Información</h3>
+        <form class="modal__form" id="modalForm" action="https://formspree.io/f/{YOUR_FORM_ID}" method="POST">
+          <input type="hidden" name="_subject" data-i18n-value="modal.requestSubject" value="Solicitud de información sobre propiedad">
+          <input type="hidden" name="property" id="modalPropertyField" value="">
+          <!-- Honeypot -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-group">
+            <label for="modalName" data-i18n="contact.name">Nombre</label>
+            <input type="text" id="modalName" name="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label for="modalEmail" data-i18n="contact.email">Email</label>
+            <input type="email" id="modalEmail" name="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="modalPhone" data-i18n="contact.phone">Teléfono</label>
+            <input type="tel" id="modalPhone" name="phone" data-i18n-placeholder="contact.phonePlaceholder" placeholder="Tu número de teléfono">
+          </div>
+          <div class="form-group">
+            <label for="modalMessage" data-i18n="contact.message">Mensaje</label>
+            <textarea id="modalMessage" name="message" rows="4" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Cuéntanos qué buscas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" data-i18n="modal.requestInfo">Solicitar Información</button>
+          <div class="form-feedback" id="modalFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""></script>
+  <script src="js/translations.js"></script>
+  <script src="js/properties.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
