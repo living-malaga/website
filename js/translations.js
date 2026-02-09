@@ -2,14 +2,22 @@ window.TRANSLATIONS = {
   es: {
     nav: {
       properties: 'Propiedades',
+      services: 'Servicios',
       map: 'Mapa',
       about: 'Sobre Nosotros',
-      contact: 'Contacto'
+      contact: 'Contacto',
+      contactBtn: 'Contáctanos'
     },
     hero: {
-      headline: 'Tu hogar junto al mar',
-      subtitle: 'Descubre las mejores propiedades en la Costa del Sol. Vivir en Málaga es disfrutar del sol, la playa y la calidad de vida.',
-      cta: 'Ver Propiedades'
+      headline: 'Tu socio inmobiliario en la Costa del Sol',
+      subtitle: 'Servicios inmobiliarios expertos para compradores internacionales y nacionales — conocimiento local, soporte multilingüe y gestión integral.',
+      cta: 'Descubre nuestras propiedades',
+      trustYearsNum: '5+',
+      trustYears: 'años en el sector',
+      trustPropertiesNum: '50+',
+      trustProperties: 'propiedades gestionadas',
+      trustNationsNum: '4+',
+      trustNations: 'nacionalidades atendidas'
     },
     properties: {
       overline: 'Costa del Sol',
@@ -18,9 +26,62 @@ window.TRANSLATIONS = {
       featured: 'Destacado',
       priceOnRequest: 'Consultar precio',
       viewDetails: 'Ver Detalles',
+      floorplan: 'Planos',
+      dossier: 'Dossier',
       beds: 'Dormitorios',
       baths: 'Baños',
-      area: 'Superficie'
+      area: 'Superficie',
+      tabPromotions: 'Promociones',
+      tabAll: 'Todas las Propiedades',
+      tabResale: 'Viviendas'
+    },
+    slider: {
+      overline: 'Amonite I',
+      subtitle: 'Descubre la transformación del proyecto',
+      before: 'Antes',
+      after: 'Después',
+      reveal: 'Descubrir'
+    },
+    services: {
+      overline: 'SERVICIOS INTEGRALES',
+      title: 'Nuestros Servicios',
+      subtitle: 'Te acompañamos en cada paso: compra, venta y gestión técnica de tu propiedad en la Costa del Sol.',
+      buyersTitle: 'Para Compradores',
+      buyersDesc: 'Servicio integral de búsqueda, asesoramiento y gestión para encontrar tu propiedad ideal.',
+      buyersItem1Title: 'Búsqueda Personalizada de Propiedades',
+      buyersItem1Detail: 'Análisis de necesidades, selección curada de propiedades y organización de visitas adaptadas a tus preferencias y presupuesto.',
+      buyersItem2Title: 'Asesoramiento Integral',
+      buyersItem2Detail: 'Análisis de inversión, orientación sobre las mejores zonas y acompañamiento en todo el proceso legal de compra.',
+      buyersItem3Title: 'Financiación Hipotecaria',
+      buyersItem3Detail: 'Conexión con entidades bancarias, comparativa de ofertas hipotecarias y negociación de las mejores condiciones.',
+      buyersItem4Title: 'Gestión de Documentación',
+      buyersItem4Detail: 'Tramitación de NIE, certificados, contratos y coordinación completa con gestoría para una compra sin complicaciones.',
+      buyersItem5Title: 'Inspección Técnica Pre-Compra',
+      buyersItem5Detail: 'Evaluación estructural de la propiedad e informe profesional detallado antes de la firma.',
+      sellersTitle: 'Para Vendedores',
+      sellersDesc: 'Maximiza el valor de tu propiedad con nuestra estrategia de marketing y gestión de venta profesional.',
+      sellersItem1Title: 'Valoración Profesional',
+      sellersItem1Detail: 'Estudio de mercado detallado, análisis competitivo de la zona y estrategia de precio óptima.',
+      sellersItem2Title: 'Marketing y Fotografía',
+      sellersItem2Detail: 'Sesión fotográfica profesional, tour virtual 3D, descripción en 4 idiomas y publicación en portales internacionales.',
+      sellersItem3Title: 'Asesoramiento de Venta',
+      sellersItem3Detail: 'Servicio de home staging, coordinación de visitas con compradores cualificados y negociación experta.',
+      sellersItem4Title: 'Documentación Legal',
+      sellersItem4Detail: 'Gestión de cédula de habitabilidad, nota simple, certificado de cargas y liberación de cargas pendientes.',
+      sellersItem5Title: 'Certificado Energético',
+      sellersItem5Detail: 'Tramitación por técnico certificado, registro oficial y certificado válido durante 10 años.',
+      technicalTitle: 'Servicios Técnicos y Legales',
+      technicalDesc: 'Soluciones técnicas y asesoría legal especializada para propietarios e inversores.',
+      technicalItem1Title: 'Certificado Eficiencia Energética',
+      technicalItem1Detail: 'Obligatorio para venta y alquiler. Realización por técnico certificado con entrega en 48-72 horas.',
+      technicalItem2Title: 'ITE (Inspección Técnica de Edificios)',
+      technicalItem2Detail: 'Inspección obligatoria para edificios de más de 50 años. Informe completo del estado de conservación.',
+      technicalItem3Title: 'Reformas y Construcción',
+      technicalItem3Detail: 'Gestión integral: proyecto, obtención de licencias, ejecución de obra y supervisión profesional.',
+      technicalItem4Title: 'Gestión de Alquileres',
+      technicalItem4Detail: 'Redacción de contratos, búsqueda de inquilinos, gestión de cobros y presentación de declaraciones.',
+      technicalItem5Title: 'Asesoría Fiscal Inmobiliaria',
+      technicalItem5Detail: 'Gestión de ITP, plusvalía, IBI y declaraciones fiscales para residentes y no residentes.'
     },
     map: {
       overline: 'Explora',
@@ -30,9 +91,29 @@ window.TRANSLATIONS = {
     about: {
       overline: 'Quiénes Somos',
       title: 'Sobre Nosotros',
-      p1: 'Living Málaga Servicios Inmobiliarios, S.L. es una empresa inmobiliaria con sede en Málaga, especializada en propiedades residenciales en la Costa del Sol. Nuestro compromiso es ofrecer un servicio personalizado y cercano, ayudando a nuestros clientes a encontrar la vivienda perfecta.',
-      p2: 'Con un profundo conocimiento del mercado inmobiliario local, te acompañamos en cada paso del proceso: desde la búsqueda de la propiedad ideal hasta la firma ante notario. Trabajamos con promociones de obra nueva y propiedades de segunda mano en las mejores ubicaciones de Málaga y alrededores.',
-      p3: 'Nuestro equipo habla español, inglés, alemán y polaco, lo que nos permite atender a una clientela internacional con la misma calidad y cercanía.'
+      p1: 'Somos Living Málaga — un equipo local enraizado en esta ciudad que ama ayudar a personas de todo el mundo a encontrar su hogar en la Costa del Sol. Desde 2018, ofrecemos un servicio cercano y personalizado porque creemos que comprar una casa debe ser una experiencia emocionante, no estresante.',
+      p2: 'Conocemos cada barrio, cada calle y cada rincón de Málaga y alrededores. Te acompañamos en todo el camino: desde la primera visita hasta la firma ante notario, trabajando con obra nueva y propiedades de segunda mano en las mejores ubicaciones.',
+      p3: 'Hablamos tu idioma — literalmente. Nuestro equipo se comunica en español, inglés, alemán y polaco, para que te sientas como en casa desde el primer momento.',
+      pullquote: 'Nacidos en Málaga, ayudamos a compradores internacionales a encontrar su lugar en la Costa del Sol desde 2018'
+    },
+    testimonials: {
+      overline: 'Testimonios',
+      title: 'Lo Que Dicen Nuestros Clientes',
+      t1: {
+        quote: 'Comprar una propiedad en el extranjero parecía abrumador, pero el equipo de Living Málaga hizo que todo fuera sencillo. Su apoyo multilingüe significó que nunca nos sentimos perdidos en la traducción.',
+        name: 'Sarah M.',
+        context: 'Compró un apartamento en Torremolinos'
+      },
+      t2: {
+        quote: 'Lo que más aprecié fue su honestidad. Nunca nos presionaron y siempre nos dieron una visión clara de lo que podíamos esperar. Transparencia total de principio a fin.',
+        name: 'Thomas K.',
+        context: 'Compró una villa en Benalmádena'
+      },
+      t3: {
+        quote: 'Como polaca comprando en España, tenía muchas preguntas sobre la documentación. Living Málaga se encargó de todo el papeleo y me hicieron sentir comprendida en cada paso.',
+        name: 'Magdalena R.',
+        context: 'Compró un piso en el centro de Málaga'
+      }
     },
     contact: {
       overline: 'Hablemos',
@@ -75,6 +156,28 @@ window.TRANSLATIONS = {
       prev: 'Anterior',
       next: 'Siguiente'
     },
+    promotion: {
+      fromPrice: 'Desde',
+      unitsAvailable: 'unidades disponibles',
+      delivery: 'Entrega',
+      viewPromotion: 'Ver Promoción',
+      paymentPlan: 'Plan de Pagos',
+      availableUnitsTitle: 'Unidades Disponibles',
+      typology: 'Tipología',
+      beds: 'Hab.',
+      baths: 'Baños',
+      area: 'm²',
+      terrace: 'Terraza',
+      price: 'Precio',
+      status: 'Estado',
+      floor: 'Planta',
+      floorplanLink: 'Plano',
+      statusAvailable: 'Disponible',
+      statusReserved: 'Reservado',
+      statusSold: 'Vendido',
+      downloadFloorplan: 'Descargar plano general',
+      downloadDossier: 'Descargar dossier'
+    },
     lang: {
       es: 'Español',
       en: 'English',
@@ -85,14 +188,22 @@ window.TRANSLATIONS = {
   en: {
     nav: {
       properties: 'Properties',
+      services: 'Services',
       map: 'Map',
       about: 'About Us',
-      contact: 'Contact'
+      contact: 'Contact',
+      contactBtn: 'Contact Us'
     },
     hero: {
-      headline: 'Your home by the sea',
-      subtitle: 'Discover the best properties on the Costa del Sol. Living in Malaga means enjoying the sun, the beach, and the quality of life.',
-      cta: 'View Properties'
+      headline: 'Your property partner on the Costa del Sol',
+      subtitle: 'Expert property services for international and domestic buyers — local knowledge, multilingual support, end-to-end management.',
+      cta: 'Discover our properties',
+      trustYearsNum: '5+',
+      trustYears: 'years in the industry',
+      trustPropertiesNum: '50+',
+      trustProperties: 'properties managed',
+      trustNationsNum: '4+',
+      trustNations: 'client nationalities served'
     },
     properties: {
       overline: 'Costa del Sol',
@@ -101,9 +212,62 @@ window.TRANSLATIONS = {
       featured: 'Featured',
       priceOnRequest: 'Price on request',
       viewDetails: 'View Details',
+      floorplan: 'Floor Plan',
+      dossier: 'Dossier',
       beds: 'Bedrooms',
       baths: 'Bathrooms',
-      area: 'Area'
+      area: 'Area',
+      tabPromotions: 'Promotions',
+      tabAll: 'All Properties',
+      tabResale: 'Homes'
+    },
+    slider: {
+      overline: 'Amonite I',
+      subtitle: 'Discover the project transformation',
+      before: 'Before',
+      after: 'After',
+      reveal: 'Reveal'
+    },
+    services: {
+      overline: 'COMPREHENSIVE SERVICES',
+      title: 'Our Services',
+      subtitle: 'We accompany you at every step: buying, selling and technical management of your property on the Costa del Sol.',
+      buyersTitle: 'For Buyers',
+      buyersDesc: 'Full-service property search, advisory and management to help you find your ideal property.',
+      buyersItem1Title: 'Personalised Property Search',
+      buyersItem1Detail: 'Needs analysis, curated property selection and organised viewings tailored to your preferences and budget.',
+      buyersItem2Title: 'Comprehensive Advisory',
+      buyersItem2Detail: 'Investment analysis, guidance on the best areas and support throughout the entire legal purchase process.',
+      buyersItem3Title: 'Mortgage Financing',
+      buyersItem3Detail: 'Bank introductions, mortgage offer comparisons and negotiation of the best terms and conditions.',
+      buyersItem4Title: 'Documentation Management',
+      buyersItem4Detail: 'NIE application, certificates, contracts and full coordination with legal advisors for a hassle-free purchase.',
+      buyersItem5Title: 'Pre-Purchase Technical Inspection',
+      buyersItem5Detail: 'Structural assessment of the property and detailed professional report before signing.',
+      sellersTitle: 'For Sellers',
+      sellersDesc: 'Maximise your property value with our professional marketing strategy and sales management.',
+      sellersItem1Title: 'Professional Valuation',
+      sellersItem1Detail: 'Detailed market study, competitive area analysis and optimal pricing strategy.',
+      sellersItem2Title: 'Marketing & Photography',
+      sellersItem2Detail: 'Professional photo shoot, 3D virtual tour, four-language listing and publication on international portals.',
+      sellersItem3Title: 'Sales Advisory',
+      sellersItem3Detail: 'Home staging service, viewings with qualified buyers and expert negotiation.',
+      sellersItem4Title: 'Legal Documentation',
+      sellersItem4Detail: 'Certificate of occupancy, property registry extract, charge certificate and clearance of outstanding encumbrances.',
+      sellersItem5Title: 'Energy Performance Certificate',
+      sellersItem5Detail: 'Issued by a certified technician, officially registered and valid for 10 years.',
+      technicalTitle: 'Technical & Legal Services',
+      technicalDesc: 'Specialised technical solutions and legal advice for property owners and investors.',
+      technicalItem1Title: 'Energy Performance Certificate',
+      technicalItem1Detail: 'Mandatory for sales and rentals. Prepared by a certified technician with delivery in 48–72 hours.',
+      technicalItem2Title: 'ITE (Building Technical Inspection)',
+      technicalItem2Detail: 'Compulsory inspection for buildings over 50 years old. Full report on the state of conservation.',
+      technicalItem3Title: 'Renovations & Construction',
+      technicalItem3Detail: 'End-to-end management: project design, permit acquisition, construction and professional supervision.',
+      technicalItem4Title: 'Rental Management',
+      technicalItem4Detail: 'Contract drafting, tenant sourcing, rent collection and filing of tax declarations.',
+      technicalItem5Title: 'Property Tax Advisory',
+      technicalItem5Detail: 'Management of transfer tax, capital gains, property tax and fiscal declarations for residents and non-residents.'
     },
     map: {
       overline: 'Explore',
@@ -113,9 +277,29 @@ window.TRANSLATIONS = {
     about: {
       overline: 'Who We Are',
       title: 'About Us',
-      p1: 'Living Málaga Servicios Inmobiliarios, S.L. is a real estate company based in Malaga, specialising in residential properties on the Costa del Sol. Our commitment is to offer a personalised and approachable service, helping our clients find the perfect home.',
-      p2: 'With deep knowledge of the local property market, we accompany you at every step of the process: from finding the ideal property to signing at the notary. We work with new-build developments and resale properties in the best locations in and around Malaga.',
-      p3: 'Our team speaks Spanish, English, German, and Polish, allowing us to serve an international clientele with the same quality and personal touch.'
+      p1: 'We are Living Málaga — a local team rooted in this city who love helping people from around the world find their home on the Costa del Sol. Since 2018, we have offered a close, personalised service because we believe buying a home should be exciting, not stressful.',
+      p2: 'We know every neighbourhood, every street and every corner of Malaga and its surroundings. We walk with you the entire way: from the first viewing to signing at the notary, working with new-build developments and resale properties in the best locations.',
+      p3: 'We speak your language — literally. Our team communicates in Spanish, English, German and Polish, so you feel at home from the very first moment.',
+      pullquote: 'Born in Málaga, helping international buyers find their place on the Costa del Sol since 2018'
+    },
+    testimonials: {
+      overline: 'Testimonials',
+      title: 'What Our Clients Say',
+      t1: {
+        quote: 'Buying a property abroad felt overwhelming, but the Living Málaga team made everything seamless. Their multilingual support meant we never felt lost in translation.',
+        name: 'Sarah M.',
+        context: 'Bought an apartment in Torremolinos'
+      },
+      t2: {
+        quote: 'What I appreciated most was their honesty. They never pushed us and always gave a clear picture of what to expect. Complete transparency from start to finish.',
+        name: 'Thomas K.',
+        context: 'Bought a villa in Benalmádena'
+      },
+      t3: {
+        quote: 'As a Polish buyer in Spain, I had so many questions about paperwork. Living Málaga handled all the documentation and made me feel understood every step of the way.',
+        name: 'Magdalena R.',
+        context: 'Bought a flat in Málaga centre'
+      }
     },
     contact: {
       overline: 'Get in Touch',
@@ -158,6 +342,28 @@ window.TRANSLATIONS = {
       prev: 'Previous',
       next: 'Next'
     },
+    promotion: {
+      fromPrice: 'From',
+      unitsAvailable: 'units available',
+      delivery: 'Delivery',
+      viewPromotion: 'View Promotion',
+      paymentPlan: 'Payment Plan',
+      availableUnitsTitle: 'Available Units',
+      typology: 'Typology',
+      beds: 'Beds',
+      baths: 'Baths',
+      area: 'm²',
+      terrace: 'Terrace',
+      price: 'Price',
+      status: 'Status',
+      floor: 'Floor',
+      floorplanLink: 'Plan',
+      statusAvailable: 'Available',
+      statusReserved: 'Reserved',
+      statusSold: 'Sold',
+      downloadFloorplan: 'Download general floor plan',
+      downloadDossier: 'Download dossier'
+    },
     lang: {
       es: 'Español',
       en: 'English',
@@ -168,14 +374,22 @@ window.TRANSLATIONS = {
   de: {
     nav: {
       properties: 'Immobilien',
+      services: 'Dienstleistungen',
       map: 'Karte',
       about: 'Über Uns',
-      contact: 'Kontakt'
+      contact: 'Kontakt',
+      contactBtn: 'Kontaktieren Sie uns'
     },
     hero: {
-      headline: 'Dein Zuhause am Meer',
-      subtitle: 'Entdecken Sie die besten Immobilien an der Costa del Sol. In Málaga zu leben bedeutet, Sonne, Strand und Lebensqualität zu genießen.',
-      cta: 'Immobilien ansehen'
+      headline: 'Ihr Immobilienpartner an der Costa del Sol',
+      subtitle: 'Professionelle Immobilienservices für internationale und nationale Käufer — lokales Know-how, mehrsprachige Betreuung, Rundum-Management.',
+      cta: 'Entdecken Sie unsere Immobilien',
+      trustYearsNum: '5+',
+      trustYears: 'Jahre in der Branche',
+      trustPropertiesNum: '50+',
+      trustProperties: 'verwaltete Immobilien',
+      trustNationsNum: '4+',
+      trustNations: 'betreute Nationalitäten'
     },
     properties: {
       overline: 'Costa del Sol',
@@ -184,9 +398,62 @@ window.TRANSLATIONS = {
       featured: 'Empfohlen',
       priceOnRequest: 'Preis auf Anfrage',
       viewDetails: 'Details ansehen',
+      floorplan: 'Grundriss',
+      dossier: 'Dossier',
       beds: 'Schlafzimmer',
       baths: 'Bäder',
-      area: 'Fläche'
+      area: 'Fläche',
+      tabPromotions: 'Neubauprojekte',
+      tabAll: 'Alle Immobilien',
+      tabResale: 'Wohnungen'
+    },
+    slider: {
+      overline: 'Amonite I',
+      subtitle: 'Entdecken Sie die Transformation des Projekts',
+      before: 'Vorher',
+      after: 'Nachher',
+      reveal: 'Entdecken'
+    },
+    services: {
+      overline: 'UMFASSENDE DIENSTLEISTUNGEN',
+      title: 'Unsere Dienstleistungen',
+      subtitle: 'Wir begleiten Sie bei jedem Schritt: Kauf, Verkauf und technische Verwaltung Ihrer Immobilie an der Costa del Sol.',
+      buyersTitle: 'Für Käufer',
+      buyersDesc: 'Umfassender Service bei der Immobiliensuche, Beratung und Verwaltung, um Ihre Traumimmobilie zu finden.',
+      buyersItem1Title: 'Individuelle Immobiliensuche',
+      buyersItem1Detail: 'Bedarfsanalyse, kuratierte Immobilienauswahl und organisierte Besichtigungen nach Ihren Wünschen und Budget.',
+      buyersItem2Title: 'Ganzheitliche Beratung',
+      buyersItem2Detail: 'Investitionsanalyse, Orientierung zu den besten Lagen und Begleitung durch den gesamten rechtlichen Kaufprozess.',
+      buyersItem3Title: 'Hypothekenfinanzierung',
+      buyersItem3Detail: 'Kontakte zu Banken, Vergleich von Hypothekenangeboten und Verhandlung der besten Konditionen.',
+      buyersItem4Title: 'Dokumentenverwaltung',
+      buyersItem4Detail: 'NIE-Beantragung, Bescheinigungen, Verträge und vollständige Koordination mit der Kanzlei für einen reibungslosen Kauf.',
+      buyersItem5Title: 'Technische Inspektion vor dem Kauf',
+      buyersItem5Detail: 'Strukturelle Bewertung der Immobilie und detaillierter professioneller Bericht vor der Unterzeichnung.',
+      sellersTitle: 'Für Verkäufer',
+      sellersDesc: 'Maximieren Sie den Wert Ihrer Immobilie mit unserer professionellen Marketingstrategie und Verkaufsverwaltung.',
+      sellersItem1Title: 'Professionelle Bewertung',
+      sellersItem1Detail: 'Detaillierte Marktstudie, Wettbewerbsanalyse der Umgebung und optimale Preisstrategie.',
+      sellersItem2Title: 'Marketing & Fotografie',
+      sellersItem2Detail: 'Professionelles Fotoshooting, virtueller 3D-Rundgang, Beschreibung in 4 Sprachen und Veröffentlichung auf internationalen Portalen.',
+      sellersItem3Title: 'Verkaufsberatung',
+      sellersItem3Detail: 'Home-Staging-Service, Koordination von Besichtigungen mit qualifizierten Käufern und professionelle Verhandlung.',
+      sellersItem4Title: 'Rechtliche Dokumentation',
+      sellersItem4Detail: 'Bewohnbarkeitsbescheinigung, Grundbuchauszug, Lastenbescheinigung und Löschung offener Belastungen.',
+      sellersItem5Title: 'Energieausweis',
+      sellersItem5Detail: 'Erstellung durch zertifizierten Techniker, offizielle Registrierung und 10 Jahre gültig.',
+      technicalTitle: 'Technische & Rechtliche Dienste',
+      technicalDesc: 'Spezialisierte technische Lösungen und Rechtsberatung für Eigentümer und Investoren.',
+      technicalItem1Title: 'Energieausweis',
+      technicalItem1Detail: 'Pflicht bei Verkauf und Vermietung. Erstellung durch zertifizierten Techniker mit Lieferung in 48–72 Stunden.',
+      technicalItem2Title: 'ITE (Technische Gebäudeinspektion)',
+      technicalItem2Detail: 'Pflichtinspektion für Gebäude über 50 Jahre. Vollständiger Bericht zum Erhaltungszustand.',
+      technicalItem3Title: 'Renovierungen & Bau',
+      technicalItem3Detail: 'Komplettmanagement: Projektplanung, Genehmigungen, Bauausführung und professionelle Überwachung.',
+      technicalItem4Title: 'Mietverwaltung',
+      technicalItem4Detail: 'Vertragserstellung, Mietersuche, Mieteinzug und Abgabe von Steuererklärungen.',
+      technicalItem5Title: 'Immobilien-Steuerberatung',
+      technicalItem5Detail: 'Verwaltung von Grunderwerbsteuer, Wertzuwachssteuer, Grundsteuer und Steuererklärungen für Residenten und Nicht-Residenten.'
     },
     map: {
       overline: 'Entdecken',
@@ -196,9 +463,29 @@ window.TRANSLATIONS = {
     about: {
       overline: 'Wer Wir Sind',
       title: 'Über Uns',
-      p1: 'Living Málaga Servicios Inmobiliarios, S.L. ist ein Immobilienunternehmen mit Sitz in Málaga, das sich auf Wohnimmobilien an der Costa del Sol spezialisiert hat. Unser Ziel ist es, einen persönlichen und nahbaren Service zu bieten und unseren Kunden zu helfen, das perfekte Zuhause zu finden.',
-      p2: 'Mit fundierter Kenntnis des lokalen Immobilienmarktes begleiten wir Sie bei jedem Schritt: von der Suche nach der idealen Immobilie bis zur Unterschrift beim Notar. Wir arbeiten mit Neubauvorhaben und Bestandsimmobilien in den besten Lagen in und um Málaga.',
-      p3: 'Unser Team spricht Spanisch, Englisch, Deutsch und Polnisch, sodass wir unsere internationale Kundschaft mit der gleichen Qualität und Nähe betreuen können.'
+      p1: 'Wir sind Living Málaga — ein lokales Team, das in dieser Stadt verwurzelt ist und Menschen aus aller Welt dabei hilft, ihr Zuhause an der Costa del Sol zu finden. Seit 2018 bieten wir einen persönlichen und nahbaren Service, weil wir glauben, dass ein Immobilienkauf aufregend sein sollte — nicht stressig.',
+      p2: 'Wir kennen jedes Viertel, jede Straße und jeden Winkel von Málaga und Umgebung. Wir begleiten Sie den gesamten Weg: von der ersten Besichtigung bis zur Unterschrift beim Notar, mit Neubauvorhaben und Bestandsimmobilien in den besten Lagen.',
+      p3: 'Wir sprechen Ihre Sprache — im wahrsten Sinne des Wortes. Unser Team kommuniziert auf Spanisch, Englisch, Deutsch und Polnisch, damit Sie sich von Anfang an wie zu Hause fühlen.',
+      pullquote: 'In Málaga geboren, seit 2018 helfen wir internationalen Käufern, ihren Platz an der Costa del Sol zu finden'
+    },
+    testimonials: {
+      overline: 'Kundenstimmen',
+      title: 'Was Unsere Kunden Sagen',
+      t1: {
+        quote: 'Der Kauf einer Immobilie im Ausland schien überwältigend, aber das Team von Living Málaga hat alles reibungslos gestaltet. Dank der mehrsprachigen Unterstützung fühlten wir uns nie verloren.',
+        name: 'Sarah M.',
+        context: 'Kaufte eine Wohnung in Torremolinos'
+      },
+      t2: {
+        quote: 'Was ich am meisten schätzte, war ihre Ehrlichkeit. Sie haben uns nie unter Druck gesetzt und immer ein klares Bild davon gegeben, was uns erwartet. Völlige Transparenz von Anfang bis Ende.',
+        name: 'Thomas K.',
+        context: 'Kaufte eine Villa in Benalmádena'
+      },
+      t3: {
+        quote: 'Als polnische Käuferin in Spanien hatte ich viele Fragen zur Dokumentation. Living Málaga hat den gesamten Papierkram erledigt und mir das Gefühl gegeben, bei jedem Schritt verstanden zu werden.',
+        name: 'Magdalena R.',
+        context: 'Kaufte eine Wohnung im Zentrum von Málaga'
+      }
     },
     contact: {
       overline: 'Kontaktieren Sie Uns',
@@ -241,6 +528,28 @@ window.TRANSLATIONS = {
       prev: 'Zurück',
       next: 'Weiter'
     },
+    promotion: {
+      fromPrice: 'Ab',
+      unitsAvailable: 'verfügbare Einheiten',
+      delivery: 'Übergabe',
+      viewPromotion: 'Projekt ansehen',
+      paymentPlan: 'Zahlungsplan',
+      availableUnitsTitle: 'Verfügbare Einheiten',
+      typology: 'Typologie',
+      beds: 'Zi.',
+      baths: 'Bäder',
+      area: 'm²',
+      terrace: 'Terrasse',
+      price: 'Preis',
+      status: 'Status',
+      floor: 'Etage',
+      floorplanLink: 'Plan',
+      statusAvailable: 'Verfügbar',
+      statusReserved: 'Reserviert',
+      statusSold: 'Verkauft',
+      downloadFloorplan: 'Gesamtgrundriss herunterladen',
+      downloadDossier: 'Dossier herunterladen'
+    },
     lang: {
       es: 'Español',
       en: 'English',
@@ -251,14 +560,22 @@ window.TRANSLATIONS = {
   pl: {
     nav: {
       properties: 'Nieruchomości',
+      services: 'Usługi',
       map: 'Mapa',
       about: 'O Nas',
-      contact: 'Kontakt'
+      contact: 'Kontakt',
+      contactBtn: 'Skontaktuj się'
     },
     hero: {
-      headline: 'Twój dom nad morzem',
-      subtitle: 'Odkryj najlepsze nieruchomości na Costa del Sol. Życie w Maladze to radość ze słońca, plaży i jakości życia.',
-      cta: 'Zobacz Nieruchomości'
+      headline: 'Twój partner nieruchomości na Costa del Sol',
+      subtitle: 'Profesjonalne usługi dla międzynarodowych i krajowych nabywców — lokalna wiedza, wielojęzyczne wsparcie, kompleksowa obsługa.',
+      cta: 'Odkryj nasze nieruchomości',
+      trustYearsNum: '5+',
+      trustYears: 'lat w branży',
+      trustPropertiesNum: '50+',
+      trustProperties: 'obsłużonych nieruchomości',
+      trustNationsNum: '4+',
+      trustNations: 'obsłużonych narodowości'
     },
     properties: {
       overline: 'Costa del Sol',
@@ -267,9 +584,62 @@ window.TRANSLATIONS = {
       featured: 'Wyróżnione',
       priceOnRequest: 'Cena na zapytanie',
       viewDetails: 'Zobacz Szczegóły',
+      floorplan: 'Rzut',
+      dossier: 'Dossier',
       beds: 'Sypialnie',
       baths: 'Łazienki',
-      area: 'Powierzchnia'
+      area: 'Powierzchnia',
+      tabPromotions: 'Inwestycje',
+      tabAll: 'Wszystkie Nieruchomości',
+      tabResale: 'Mieszkania'
+    },
+    slider: {
+      overline: 'Amonite I',
+      subtitle: 'Odkryj transformację projektu',
+      before: 'Przed',
+      after: 'Po',
+      reveal: 'Odkryj'
+    },
+    services: {
+      overline: 'KOMPLEKSOWE USŁUGI',
+      title: 'Nasze Usługi',
+      subtitle: 'Towarzyszymy Ci na każdym kroku: zakup, sprzedaż i zarządzanie techniczne Twoją nieruchomością na Costa del Sol.',
+      buyersTitle: 'Dla Kupujących',
+      buyersDesc: 'Kompleksowe wyszukiwanie nieruchomości, doradztwo i zarządzanie, aby znaleźć Twoją wymarzoną nieruchomość.',
+      buyersItem1Title: 'Spersonalizowane Wyszukiwanie Nieruchomości',
+      buyersItem1Detail: 'Analiza potrzeb, wyselekcjonowane nieruchomości i zorganizowane wizyty dopasowane do Twoich preferencji i budżetu.',
+      buyersItem2Title: 'Kompleksowe Doradztwo',
+      buyersItem2Detail: 'Analiza inwestycyjna, wskazówki dotyczące najlepszych lokalizacji i wsparcie w całym procesie prawnym zakupu.',
+      buyersItem3Title: 'Finansowanie Hipoteczne',
+      buyersItem3Detail: 'Kontakty z bankami, porównanie ofert kredytowych i negocjacja najlepszych warunków.',
+      buyersItem4Title: 'Zarządzanie Dokumentacją',
+      buyersItem4Detail: 'Wniosek o NIE, certyfikaty, umowy i pełna koordynacja z kancelarią prawną dla bezproblemowego zakupu.',
+      buyersItem5Title: 'Inspekcja Techniczna Przed Zakupem',
+      buyersItem5Detail: 'Ocena strukturalna nieruchomości i szczegółowy raport profesjonalny przed podpisaniem umowy.',
+      sellersTitle: 'Dla Sprzedających',
+      sellersDesc: 'Zmaksymalizuj wartość swojej nieruchomości dzięki naszej profesjonalnej strategii marketingowej i zarządzaniu sprzedażą.',
+      sellersItem1Title: 'Profesjonalna Wycena',
+      sellersItem1Detail: 'Szczegółowe badanie rynku, analiza konkurencji w okolicy i optymalna strategia cenowa.',
+      sellersItem2Title: 'Marketing i Fotografia',
+      sellersItem2Detail: 'Profesjonalna sesja zdjęciowa, wirtualny spacer 3D, opis w 4 językach i publikacja na międzynarodowych portalach.',
+      sellersItem3Title: 'Doradztwo Sprzedażowe',
+      sellersItem3Detail: 'Usługa home staging, koordynacja wizyt z kwalifikowanymi kupcami i profesjonalne negocjacje.',
+      sellersItem4Title: 'Dokumentacja Prawna',
+      sellersItem4Detail: 'Świadectwo zamieszkania, wypis z rejestru nieruchomości, zaświadczenie o obciążeniach i usunięcie zaległych obciążeń.',
+      sellersItem5Title: 'Certyfikat Energetyczny',
+      sellersItem5Detail: 'Wystawiony przez certyfikowanego technika, oficjalnie zarejestrowany i ważny przez 10 lat.',
+      technicalTitle: 'Usługi Techniczne i Prawne',
+      technicalDesc: 'Specjalistyczne rozwiązania techniczne i doradztwo prawne dla właścicieli i inwestorów.',
+      technicalItem1Title: 'Certyfikat Efektywności Energetycznej',
+      technicalItem1Detail: 'Obowiązkowy przy sprzedaży i wynajmie. Wykonanie przez certyfikowanego technika z dostawą w 48–72 godziny.',
+      technicalItem2Title: 'ITE (Przegląd Techniczny Budynku)',
+      technicalItem2Detail: 'Obowiązkowa inspekcja budynków powyżej 50 lat. Pełny raport o stanie technicznym.',
+      technicalItem3Title: 'Remonty i Budowa',
+      technicalItem3Detail: 'Kompleksowe zarządzanie: projekt, uzyskanie pozwoleń, realizacja prac i profesjonalny nadzór.',
+      technicalItem4Title: 'Zarządzanie Wynajmem',
+      technicalItem4Detail: 'Sporządzanie umów, wyszukiwanie najemców, zarządzanie płatnościami i składanie deklaracji podatkowych.',
+      technicalItem5Title: 'Doradztwo Podatkowe ds. Nieruchomości',
+      technicalItem5Detail: 'Obsługa podatku od przeniesienia własności, podatku od wzrostu wartości, podatku od nieruchomości i deklaracji podatkowych dla rezydentów i nierezydentów.'
     },
     map: {
       overline: 'Odkrywaj',
@@ -279,9 +649,29 @@ window.TRANSLATIONS = {
     about: {
       overline: 'Kim Jesteśmy',
       title: 'O Nas',
-      p1: 'Living Málaga Servicios Inmobiliarios, S.L. to firma nieruchomościowa z siedzibą w Maladze, specjalizująca się w nieruchomościach mieszkalnych na Costa del Sol. Naszym celem jest oferowanie spersonalizowanej i przyjaznej obsługi, pomagając naszym klientom znaleźć wymarzony dom.',
-      p2: 'Dzięki głębokiej znajomości lokalnego rynku nieruchomości towarzyszymy Ci na każdym etapie: od znalezienia idealnej nieruchomości po podpisanie aktu notarialnego. Współpracujemy z nowymi inwestycjami deweloperskimi oraz nieruchomościami z rynku wtórnego w najlepszych lokalizacjach w Maladze i okolicach.',
-      p3: 'Nasz zespół mówi po hiszpańsku, angielsku, niemiecku i polsku, co pozwala nam obsługiwać międzynarodową klientelę z tą samą jakością i osobistym podejściem.'
+      p1: 'Jesteśmy Living Málaga — lokalny zespół zakorzeniony w tym mieście, który z pasją pomaga ludziom z całego świata znaleźć swój dom na Costa del Sol. Od 2018 roku oferujemy bliską i spersonalizowaną obsługę, bo wierzymy, że zakup domu powinien być ekscytujący, a nie stresujący.',
+      p2: 'Znamy każdą dzielnicę, każdą ulicę i każdy zakątek Malagi i okolic. Towarzyszymy Ci na całej drodze: od pierwszego oglądania po podpisanie aktu notarialnego, współpracując z nowymi inwestycjami i nieruchomościami z rynku wtórnego w najlepszych lokalizacjach.',
+      p3: 'Mówimy w Twoim języku — dosłownie. Nasz zespół komunikuje się po hiszpańsku, angielsku, niemiecku i polsku, abyś czuł się jak w domu od pierwszego momentu.',
+      pullquote: 'Urodzeni w Maladze, od 2018 roku pomagamy międzynarodowym nabywcom znaleźć swoje miejsce na Costa del Sol'
+    },
+    testimonials: {
+      overline: 'Opinie',
+      title: 'Co Mówią Nasi Klienci',
+      t1: {
+        quote: 'Zakup nieruchomości za granicą wydawał się przytłaczający, ale zespół Living Málaga sprawił, że wszystko przebiegło bezproblemowo. Dzięki wielojęzycznemu wsparciu nigdy nie czuliśmy się zagubieni.',
+        name: 'Sarah M.',
+        context: 'Kupiła mieszkanie w Torremolinos'
+      },
+      t2: {
+        quote: 'Najbardziej doceniłem ich uczciwość. Nigdy nas nie naciskali i zawsze dawali jasny obraz tego, czego się spodziewać. Pełna przejrzystość od początku do końca.',
+        name: 'Thomas K.',
+        context: 'Kupił willę w Benalmádenie'
+      },
+      t3: {
+        quote: 'Jako Polka kupująca w Hiszpanii miałam wiele pytań o dokumentację. Living Málaga zajęło się całą papierkową robotą i sprawiło, że czułam się zrozumiana na każdym kroku.',
+        name: 'Magdalena R.',
+        context: 'Kupiła mieszkanie w centrum Malagi'
+      }
     },
     contact: {
       overline: 'Porozmawiajmy',
@@ -323,6 +713,28 @@ window.TRANSLATIONS = {
       gatedCommunity: 'Osiedle zamknięte',
       prev: 'Poprzedni',
       next: 'Następny'
+    },
+    promotion: {
+      fromPrice: 'Od',
+      unitsAvailable: 'dostępnych jednostek',
+      delivery: 'Dostawa',
+      viewPromotion: 'Zobacz Inwestycję',
+      paymentPlan: 'Plan Płatności',
+      availableUnitsTitle: 'Dostępne Jednostki',
+      typology: 'Typologia',
+      beds: 'Syp.',
+      baths: 'Łaz.',
+      area: 'm²',
+      terrace: 'Taras',
+      price: 'Cena',
+      status: 'Status',
+      floor: 'Piętro',
+      floorplanLink: 'Rzut',
+      statusAvailable: 'Dostępny',
+      statusReserved: 'Zarezerwowany',
+      statusSold: 'Sprzedany',
+      downloadFloorplan: 'Pobierz ogólny rzut',
+      downloadDossier: 'Pobierz dossier'
     },
     lang: {
       es: 'Español',

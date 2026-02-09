@@ -31,6 +31,7 @@
 
       <div class="navbar__links" id="navLinks">
         <a href="#properties" class="navbar__link" data-i18n="nav.properties">Propiedades</a>
+        <a href="#services" class="navbar__link" data-i18n="nav.services">Servicios</a>
         <a href="#map" class="navbar__link" data-i18n="nav.map">Mapa</a>
         <a href="#about" class="navbar__link" data-i18n="nav.about">Sobre Nosotros</a>
         <a href="#contact" class="navbar__link" data-i18n="nav.contact">Contacto</a>
@@ -52,6 +53,8 @@
           </div>
         </div>
 
+        <a href="#contact" class="navbar__contact-btn" data-i18n="nav.contactBtn">Contáctanos</a>
+
         <button class="navbar__hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
           <span class="navbar__hamburger-line"></span>
           <span class="navbar__hamburger-line"></span>
@@ -63,11 +66,34 @@
 
   <!-- ========== HERO ========== -->
   <section class="hero" id="hero">
-    <div class="hero__overlay"></div>
-    <div class="hero__content">
-      <h1 class="hero__headline" data-i18n="hero.headline">Tu hogar junto al mar</h1>
-      <p class="hero__subtitle" data-i18n="hero.subtitle">Descubre las mejores propiedades en la Costa del Sol. Vivir en Málaga es disfrutar del sol, la playa y la calidad de vida.</p>
-      <a href="#properties" class="hero__cta" data-i18n="hero.cta">Ver Propiedades</a>
+    <div class="hero__container">
+      <div class="hero__content">
+        <h1 class="hero__headline" data-i18n="hero.headline">Tu socio inmobiliario en la Costa del Sol</h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">Servicios inmobiliarios expertos para compradores internacionales y nacionales — conocimiento local, soporte multilingüe y gestión integral.</p>
+        <a href="#properties" class="hero__cta">
+          <span data-i18n="hero.cta">Descubre nuestras propiedades</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        <div class="hero__trust">
+          <div class="hero__trust-item">
+            <span class="hero__trust-number" data-i18n="hero.trustYearsNum">5+</span>
+            <span class="hero__trust-label" data-i18n="hero.trustYears">años en el sector</span>
+          </div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-number" data-i18n="hero.trustPropertiesNum">50+</span>
+            <span class="hero__trust-label" data-i18n="hero.trustProperties">propiedades gestionadas</span>
+          </div>
+          <div class="hero__trust-item">
+            <span class="hero__trust-number" data-i18n="hero.trustNationsNum">4+</span>
+            <span class="hero__trust-label" data-i18n="hero.trustNations">nacionalidades atendidas</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__image-block">
+        <div class="hero__image-wrapper">
+          <img src="Examples/Balance.png" alt="Costa del Sol Property" class="hero__image">
+        </div>
+      </div>
     </div>
   </section>
 
@@ -84,8 +110,177 @@
       <p class="section__overline reveal-on-scroll" data-i18n="properties.overline">Costa del Sol</p>
       <h2 class="section__title reveal-on-scroll" data-i18n="properties.title">Nuestras Propiedades</h2>
       <p class="section__subtitle reveal-on-scroll" data-i18n="properties.subtitle">Encuentra tu hogar ideal en la Costa del Sol</p>
-      <div class="properties__grid reveal-stagger" id="propertiesGrid">
-        <!-- Property cards rendered by JS -->
+
+      <!-- Tab bar -->
+      <div class="properties-tabs" role="tablist" aria-label="Categorías de propiedades">
+        <button class="properties-tabs__tab" role="tab" aria-selected="false" aria-controls="promotionsPanel" id="tabPromotions" data-i18n="properties.tabPromotions" tabindex="-1">Promociones</button>
+        <button class="properties-tabs__tab properties-tabs__tab--active" role="tab" aria-selected="true" aria-controls="allPropertiesPanel" id="tabAll" data-i18n="properties.tabAll">Todas las Propiedades</button>
+        <button class="properties-tabs__tab" role="tab" aria-selected="false" aria-controls="resalePanel" id="tabResale" data-i18n="properties.tabResale" tabindex="-1">Viviendas</button>
+      </div>
+
+      <!-- Promotions panel -->
+      <div class="properties-tabs__panel" role="tabpanel" id="promotionsPanel" aria-labelledby="tabPromotions" hidden>
+        <div class="properties__grid reveal-stagger" id="promotionsGrid">
+          <!-- Promotion cards rendered by JS -->
+        </div>
+      </div>
+
+      <!-- All properties panel -->
+      <div class="properties-tabs__panel" role="tabpanel" id="allPropertiesPanel" aria-labelledby="tabAll">
+        <div class="properties__grid reveal-stagger" id="allPropertiesGrid">
+          <!-- All property + promotion summary cards rendered by JS -->
+        </div>
+      </div>
+
+      <!-- Resale panel -->
+      <div class="properties-tabs__panel" role="tabpanel" id="resalePanel" aria-labelledby="tabResale" hidden>
+        <div class="properties__grid reveal-stagger" id="resaleGrid">
+          <!-- Resale-only property cards rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEFORE / AFTER SLIDER ========== -->
+  <section class="section slider-section" id="slider">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="slider.overline">Amonite I</p>
+      <p class="section__subtitle reveal-on-scroll" data-i18n="slider.subtitle">Descubre la transformación del proyecto</p>
+
+      <div class="ba-slider reveal-scale" id="baSlider">
+        <img src="Slide-banner/empty.jpg" class="ba-slider__image ba-slider__before" alt="Before">
+        <img src="Slide-banner/building.jpg" class="ba-slider__image ba-slider__after" id="baAfterImg" alt="After">
+        <div class="ba-slider__line" id="baLine"></div>
+        <input type="range" min="0" max="100" value="100" class="ba-slider__input" id="baRange" aria-label="Before/After slider">
+        <span class="ba-slider__label ba-slider__label--before" data-i18n="slider.before">Antes</span>
+        <span class="ba-slider__label ba-slider__label--after" data-i18n="slider.after">Después</span>
+        <button class="ba-slider__reveal" id="baRevealBtn" data-i18n="slider.reveal">Descubrir</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DECORATIVE RULE ========== -->
+  <div class="decorative-rule" aria-hidden="true">
+    <span class="decorative-rule__line"></span>
+    <span class="decorative-rule__dot"></span>
+    <span class="decorative-rule__line"></span>
+  </div>
+
+  <!-- ========== SERVICES ========== -->
+  <section class="section services" id="services">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="services.overline">SERVICIOS INTEGRALES</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="services.title">Nuestros Servicios</h2>
+      <p class="section__subtitle reveal-on-scroll" data-i18n="services.subtitle">Te acompañamos en cada paso: compra, venta y gestión técnica de tu propiedad en la Costa del Sol.</p>
+
+      <div class="services__grid reveal-stagger">
+
+        <!-- Buyers Card -->
+        <div class="services__card services__card--buyers">
+          <div class="services__card-header">
+            <div class="services__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+                <path d="M8 11h6"/><path d="M11 8v6"/>
+              </svg>
+            </div>
+            <h3 class="services__card-title" data-i18n="services.buyersTitle">Para Compradores</h3>
+          </div>
+          <p class="services__card-desc" data-i18n="services.buyersDesc">Servicio integral de búsqueda, asesoramiento y gestión para encontrar tu propiedad ideal.</p>
+          <div class="services__accordion">
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.buyersItem1Title">Búsqueda Personalizada de Propiedades</summary>
+              <div class="services__item-body"><p data-i18n="services.buyersItem1Detail">Análisis de necesidades, selección curada de propiedades y organización de visitas adaptadas a tus preferencias y presupuesto.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.buyersItem2Title">Asesoramiento Integral</summary>
+              <div class="services__item-body"><p data-i18n="services.buyersItem2Detail">Análisis de inversión, orientación sobre las mejores zonas y acompañamiento en todo el proceso legal de compra.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.buyersItem3Title">Financiación Hipotecaria</summary>
+              <div class="services__item-body"><p data-i18n="services.buyersItem3Detail">Conexión con entidades bancarias, comparativa de ofertas hipotecarias y negociación de las mejores condiciones.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.buyersItem4Title">Gestión de Documentación</summary>
+              <div class="services__item-body"><p data-i18n="services.buyersItem4Detail">Tramitación de NIE, certificados, contratos y coordinación completa con gestoría para una compra sin complicaciones.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.buyersItem5Title">Inspección Técnica Pre-Compra</summary>
+              <div class="services__item-body"><p data-i18n="services.buyersItem5Detail">Evaluación estructural de la propiedad e informe profesional detallado antes de la firma.</p></div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Sellers Card -->
+        <div class="services__card services__card--sellers">
+          <div class="services__card-header">
+            <div class="services__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+              </svg>
+            </div>
+            <h3 class="services__card-title" data-i18n="services.sellersTitle">Para Vendedores</h3>
+          </div>
+          <p class="services__card-desc" data-i18n="services.sellersDesc">Maximiza el valor de tu propiedad con nuestra estrategia de marketing y gestión de venta profesional.</p>
+          <div class="services__accordion">
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.sellersItem1Title">Valoración Profesional</summary>
+              <div class="services__item-body"><p data-i18n="services.sellersItem1Detail">Estudio de mercado detallado, análisis competitivo de la zona y estrategia de precio óptima.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.sellersItem2Title">Marketing y Fotografía</summary>
+              <div class="services__item-body"><p data-i18n="services.sellersItem2Detail">Sesión fotográfica profesional, tour virtual 3D, descripción en 4 idiomas y publicación en portales internacionales.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.sellersItem3Title">Asesoramiento de Venta</summary>
+              <div class="services__item-body"><p data-i18n="services.sellersItem3Detail">Servicio de home staging, coordinación de visitas con compradores cualificados y negociación experta.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.sellersItem4Title">Documentación Legal</summary>
+              <div class="services__item-body"><p data-i18n="services.sellersItem4Detail">Gestión de cédula de habitabilidad, nota simple, certificado de cargas y liberación de cargas pendientes.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.sellersItem5Title">Certificado Energético</summary>
+              <div class="services__item-body"><p data-i18n="services.sellersItem5Detail">Tramitación por técnico certificado, registro oficial y certificado válido durante 10 años.</p></div>
+            </details>
+          </div>
+        </div>
+
+        <!-- Technical Card -->
+        <div class="services__card services__card--technical">
+          <div class="services__card-header">
+            <div class="services__icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <h3 class="services__card-title" data-i18n="services.technicalTitle">Servicios Técnicos y Legales</h3>
+          </div>
+          <p class="services__card-desc" data-i18n="services.technicalDesc">Soluciones técnicas y asesoría legal especializada para propietarios e inversores.</p>
+          <div class="services__accordion">
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.technicalItem1Title">Certificado Eficiencia Energética</summary>
+              <div class="services__item-body"><p data-i18n="services.technicalItem1Detail">Obligatorio para venta y alquiler. Realización por técnico certificado con entrega en 48-72 horas.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.technicalItem2Title">ITE (Inspección Técnica de Edificios)</summary>
+              <div class="services__item-body"><p data-i18n="services.technicalItem2Detail">Inspección obligatoria para edificios de más de 50 años. Informe completo del estado de conservación.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.technicalItem3Title">Reformas y Construcción</summary>
+              <div class="services__item-body"><p data-i18n="services.technicalItem3Detail">Gestión integral: proyecto, obtención de licencias, ejecución de obra y supervisión profesional.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.technicalItem4Title">Gestión de Alquileres</summary>
+              <div class="services__item-body"><p data-i18n="services.technicalItem4Detail">Redacción de contratos, búsqueda de inquilinos, gestión de cobros y presentación de declaraciones.</p></div>
+            </details>
+            <details class="services__item">
+              <summary class="services__item-title" data-i18n="services.technicalItem5Title">Asesoría Fiscal Inmobiliaria</summary>
+              <div class="services__item-body"><p data-i18n="services.technicalItem5Detail">Gestión de ITP, plusvalía, IBI y declaraciones fiscales para residentes y no residentes.</p></div>
+            </details>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -109,13 +304,64 @@
       <h2 class="section__title reveal-on-scroll" data-i18n="about.title">Sobre Nosotros</h2>
       <div class="about__content">
         <div class="about__text reveal-from-left">
-          <p data-i18n="about.p1">Living Málaga Servicios Inmobiliarios, S.L. es una empresa inmobiliaria con sede en Málaga, especializada en propiedades residenciales en la Costa del Sol. Nuestro compromiso es ofrecer un servicio personalizado y cercano, ayudando a nuestros clientes a encontrar la vivienda perfecta.</p>
-          <p data-i18n="about.p2">Con un profundo conocimiento del mercado inmobiliario local, te acompañamos en cada paso del proceso: desde la búsqueda de la propiedad ideal hasta la firma ante notario. Trabajamos con promociones de obra nueva y propiedades de segunda mano en las mejores ubicaciones de Málaga y alrededores.</p>
-          <p data-i18n="about.p3">Nuestro equipo habla español, inglés, alemán y polaco, lo que nos permite atender a una clientela internacional con la misma calidad y cercanía.</p>
+          <p data-i18n="about.p1">Somos Living Málaga — un equipo local enraizado en esta ciudad que ama ayudar a personas de todo el mundo a encontrar su hogar en la Costa del Sol. Desde 2018, ofrecemos un servicio cercano y personalizado porque creemos que comprar una casa debe ser una experiencia emocionante, no estresante.</p>
+          <blockquote class="about__pullquote" data-i18n="about.pullquote">Nacidos en Málaga, ayudamos a compradores internacionales a encontrar su lugar en la Costa del Sol desde 2018</blockquote>
+          <p data-i18n="about.p2">Conocemos cada barrio, cada calle y cada rincón de Málaga y alrededores. Te acompañamos en todo el camino: desde la primera visita hasta la firma ante notario, trabajando con obra nueva y propiedades de segunda mano en las mejores ubicaciones.</p>
+          <p data-i18n="about.p3">Hablamos tu idioma — literalmente. Nuestro equipo se comunica en español, inglés, alemán y polaco, para que te sientas como en casa desde el primer momento.</p>
         </div>
         <div class="about__image reveal-from-right">
           <img src="LOGO/Logo_Living_Malaga_PNG_No_Background.png" alt="Living Malaga" class="about__logo">
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DECORATIVE RULE ========== -->
+  <div class="decorative-rule" aria-hidden="true">
+    <span class="decorative-rule__line"></span>
+    <span class="decorative-rule__dot"></span>
+    <span class="decorative-rule__line"></span>
+  </div>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <p class="section__overline reveal-on-scroll" data-i18n="testimonials.overline">Testimonios</p>
+      <h2 class="section__title reveal-on-scroll" data-i18n="testimonials.title">Lo Que Dicen Nuestros Clientes</h2>
+
+      <div class="testimonials__grid reveal-stagger">
+        <blockquote class="testimonials__card">
+          <p class="testimonials__quote" data-i18n="testimonials.t1.quote">Comprar una propiedad en el extranjero parecía abrumador, pero el equipo de Living Málaga hizo que todo fuera sencillo. Su apoyo multilingüe significó que nunca nos sentimos perdidos en la traducción.</p>
+          <footer class="testimonials__footer">
+            <span class="testimonials__flag" aria-label="United Kingdom">🇬🇧</span>
+            <div class="testimonials__meta">
+              <cite class="testimonials__name" data-i18n="testimonials.t1.name">Sarah M.</cite>
+              <span class="testimonials__context" data-i18n="testimonials.t1.context">Compró un apartamento en Torremolinos</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonials__card">
+          <p class="testimonials__quote" data-i18n="testimonials.t2.quote">Lo que más aprecié fue su honestidad. Nunca nos presionaron y siempre nos dieron una visión clara de lo que podíamos esperar. Transparencia total de principio a fin.</p>
+          <footer class="testimonials__footer">
+            <span class="testimonials__flag" aria-label="Germany">🇩🇪</span>
+            <div class="testimonials__meta">
+              <cite class="testimonials__name" data-i18n="testimonials.t2.name">Thomas K.</cite>
+              <span class="testimonials__context" data-i18n="testimonials.t2.context">Compró una villa en Benalmádena</span>
+            </div>
+          </footer>
+        </blockquote>
+
+        <blockquote class="testimonials__card">
+          <p class="testimonials__quote" data-i18n="testimonials.t3.quote">Como polaca comprando en España, tenía muchas preguntas sobre la documentación. Living Málaga se encargó de todo el papeleo y me hicieron sentir comprendida en cada paso.</p>
+          <footer class="testimonials__footer">
+            <span class="testimonials__flag" aria-label="Poland">🇵🇱</span>
+            <div class="testimonials__meta">
+              <cite class="testimonials__name" data-i18n="testimonials.t3.name">Magdalena R.</cite>
+              <span class="testimonials__context" data-i18n="testimonials.t3.context">Compró un piso en el centro de Málaga</span>
+            </div>
+          </footer>
+        </blockquote>
       </div>
     </div>
   </section>
@@ -184,10 +430,7 @@
   <footer class="footer">
     <div class="container">
       <div class="footer__content">
-        <div class="footer__brand">
-          <img src="LOGO/Logo_Living_Malaga_PNG_No_Background.png" alt="Living Malaga" class="footer__logo">
-          <span class="footer__brand-text">Living Malaga</span>
-        </div>
+        <img src="LOGO/Logo Blanco.png" alt="Living Malaga" class="footer__logo">
         <p class="footer__copyright" data-i18n="footer.copyright">&copy; 2025 Living Málaga Servicios Inmobiliarios, S.L. Todos los derechos reservados.</p>
       </div>
     </div>
@@ -257,6 +500,101 @@
           </div>
           <button type="submit" class="btn btn--primary" data-i18n="modal.requestInfo">Solicitar Información</button>
           <div class="form-feedback" id="modalFeedback"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== PROMOTION MODAL ========== -->
+  <div class="modal promotion-modal" id="promotionModal" role="dialog" aria-modal="true" aria-labelledby="promoModalTitle" hidden>
+    <div class="modal__backdrop" id="promoModalBackdrop"></div>
+    <div class="modal__content promotion-modal__content" role="document">
+      <button class="modal__close" id="promoModalClose" aria-label="Cerrar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+        </svg>
+      </button>
+
+      <!-- Carousel -->
+      <div class="carousel" id="promoCarousel">
+        <div class="carousel__track" id="promoCarouselTrack"></div>
+        <button class="carousel__btn carousel__btn--prev" id="promoCarouselPrev" aria-label="Anterior">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel__btn carousel__btn--next" id="promoCarouselNext" aria-label="Siguiente">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 6 15 12 9 18"/></svg>
+        </button>
+        <div class="carousel__dots" id="promoCarouselDots"></div>
+      </div>
+
+      <!-- Promotion Info -->
+      <div class="modal__body">
+        <h2 class="modal__title" id="promoModalTitle"></h2>
+        <p class="modal__location" id="promoModalLocation"></p>
+        <p class="modal__price" id="promoModalPrice"></p>
+
+        <div class="modal__description" id="promoModalDescription"></div>
+
+        <!-- Payment Plan -->
+        <h3 class="modal__section-title" id="promoPaymentPlanTitle"></h3>
+        <blockquote class="promotion-modal__payment-plan" id="promoModalPaymentPlan"></blockquote>
+
+        <!-- Community Features -->
+        <h3 class="modal__section-title" data-i18n="modal.communityFeatures">Zonas comunes</h3>
+        <div class="modal__community" id="promoModalCommunity"></div>
+
+        <!-- Units Table -->
+        <h3 class="modal__section-title" id="promoUnitsTitle"></h3>
+        <div class="promotion-modal__table-wrapper">
+          <table class="promotion-modal__table" id="promoUnitsTable">
+            <thead>
+              <tr id="promoTableHeader">
+                <!-- Rendered by JS -->
+              </tr>
+            </thead>
+            <tbody id="promoTableBody">
+              <!-- Rendered by JS -->
+            </tbody>
+          </table>
+        </div>
+
+        <!-- Downloads -->
+        <div class="promotion-modal__downloads">
+          <a href="#" class="promotion-modal__download-link" id="promoFloorplanLink" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 3v18"/></svg>
+            <span id="promoFloorplanText"></span>
+          </a>
+          <a href="#" class="promotion-modal__download-link" id="promoDossierLink" download>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+            <span id="promoDossierText"></span>
+          </a>
+        </div>
+
+        <!-- Enquiry Form -->
+        <h3 class="modal__section-title" data-i18n="modal.requestInfo">Solicitar Información</h3>
+        <form class="modal__form" id="promotionModalForm" action="https://formspree.io/f/{YOUR_FORM_ID}" method="POST">
+          <input type="hidden" name="_subject" data-i18n-value="modal.requestSubject" value="Solicitud de información sobre propiedad">
+          <input type="hidden" name="property" id="promoModalPropertyField" value="">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+
+          <div class="form-group">
+            <label for="promoModalName" data-i18n="contact.name">Nombre</label>
+            <input type="text" id="promoModalName" name="name" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Tu nombre">
+          </div>
+          <div class="form-group">
+            <label for="promoModalEmail" data-i18n="contact.email">Email</label>
+            <input type="email" id="promoModalEmail" name="email" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="tu@email.com">
+          </div>
+          <div class="form-group">
+            <label for="promoModalPhone" data-i18n="contact.phone">Teléfono</label>
+            <input type="tel" id="promoModalPhone" name="phone" data-i18n-placeholder="contact.phonePlaceholder" placeholder="Tu número de teléfono">
+          </div>
+          <div class="form-group">
+            <label for="promoModalMessage" data-i18n="contact.message">Mensaje</label>
+            <textarea id="promoModalMessage" name="message" rows="4" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Cuéntanos qué buscas..."></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary" data-i18n="modal.requestInfo">Solicitar Información</button>
+          <div class="form-feedback" id="promoModalFeedback"></div>
         </form>
       </div>
     </div>
